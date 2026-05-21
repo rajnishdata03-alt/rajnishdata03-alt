@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Rajnish Kushwaha! 👋
 
-<!--
-**rajnishdata03-alt/rajnishdata03-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎯 Future Data Scientist | Passionate AI & Analytics Enthusiast
 
-Here are some ideas to get you started:
+An aspiring Data Scientist looking to solve real-world problems using data. I love turning raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Tech Stack & Tools
+- **Languages:** Python, SQL
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code
+
+---
+
+### 📊 My Kaggle & Social Connects
+- 🏅 **Kaggle Profile:** [Visit My Kaggle](https://www.kaggle.com/royxyz03)
+- 💼 **LinkedIn:** [Let's Connect](https://linkedin.com)
+
+---
+
+### 📈 GitHub Stats
+![Rajnish's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajnishdata03-alt&show_icons=true&theme=radial)
